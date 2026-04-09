@@ -1,0 +1,27 @@
+# 飞书AI机器人配置
+
+# 飞书Webhook地址 (从飞书群聊->设置->机器人->自定义机器人获取)
+feishu:
+  webhook_url: "https://open.feishu.cn/open-apis/bot/v2/hook/YOUR_WEBHOOK_ID"
+  # 密钥 (如果启用了签名校验)
+  secret: "YOUR_SECRET_KEY"
+
+# AI API配置 (使用Kilo API)
+ai:
+  # Kilo API地址
+  base_url: "https://api.kilo-code.com"
+  # 你的API Key
+  api_key: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbnYiOiJwcm9kdWN0aW9uIiwia2lsb1VzZXJJZCI6ImI4NTQ4NjM0LTliYmItNDQzMC1hNWNlLTY5ZTcxZDU4OTg3NyIsImFwaVRva2VuUGVwcGVyIjpudWxsLCJ2ZXJzaW9uIjozLCJpYXQiOjE3NzU3NTM3NTQsImV4cCI6MTkzMzQzMzc1NH0.9BQ-LH0QYyt74SfqwQsdzNeyAz4nKTnwII9Pc6yo0DU"
+  # 使用的模型
+  model: "kilo-auto/free"
+  # 最大token数
+  max_tokens: 1024
+  # 温度参数
+  temperature: 0.7
+
+# 消息设置
+message:
+  # 触发关键词 (只有包含此关键词的消息才会触发AI回复)
+  trigger_keyword: "AI"
+  # 是否启用签名校验
+  enable_signature: false
